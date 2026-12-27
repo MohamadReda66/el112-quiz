@@ -16,6 +16,10 @@ body { background: var(--ds-page); }
 .el112-by { display: flex; align-items: center; gap: 6px; margin-top: 3px; font-size: 11px; font-weight: 600; color: #5b6b63; }
 .el112-mr { display: inline-flex; align-items: center; justify-content: center; width: 17px; height: 17px; border-radius: 99px; background: linear-gradient(135deg, #0f766e, #14b8a6); color: #fff; font-size: 8px; font-weight: 800; letter-spacing: .2px; flex: 0 0 auto; line-height: 1; }
 .el112-by b { color: #0f766e; font-weight: 800; }
+.el112-by a { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 3px; }
+.el112-by a:hover b, .el112-by a:hover .el112-role { text-decoration: underline; }
+.el112-role { color: #5b6b63; font-weight: 600; }
+.el112-ext { color: #0f766e; font-size: 10px; font-weight: 800; line-height: 1; }
 .el112-count { display: flex; gap: 10px; font-size: 12.5px; color: #5b6b63; font-variant-numeric: tabular-nums; }
 .el112-count b { color: #0f172a; }
 .el112-bar { height: 7px; background: #dbe3dd; border-radius: 99px; overflow: hidden; margin: 8px 0 10px; }
@@ -215,7 +219,7 @@ body { font-family: "Segoe UI", Roboto, Arial, sans-serif; margin: 0; color: #0f
         var st = stats();
         uid = 0;
 
-        var header = '<div class="el112-top"><div class="el112-brand">EL112 · مراجعة الفاينل<span class="el112-by"><span class="el112-mr">MR</span>إعداد <b>محمد رضا</b></span></div>' +
+        var header = '<div class="el112-top"><div class="el112-brand">EL112 · مراجعة الفاينل<span class="el112-by"><span class="el112-mr">MR</span><a class="el112-by-link" href="https://mohamadreda66.github.io/prtofolio/" target="_blank" rel="noopener" title="Mohamed Reda - Front-End Developer">إعداد <b>محمد رضا</b><span class="el112-role"> · مطور واجهات</span><span class="el112-ext" aria-hidden="true">↗</span></a></span></div>' +
             '<div class="el112-count"><span>صح <b>' + st.ok + '</b></span><span>غلط <b>' + st.bad + '</b></span><span><b>' + st.done + '</b>/' + TOTAL + '</span></div></div>' +
             '<div class="el112-bar"><i style="width:' + Math.round(100 * st.done / TOTAL) + '%"></i></div>';
 
